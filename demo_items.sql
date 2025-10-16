@@ -14,7 +14,7 @@ VALUES
   ('9', 'Pencil', 8.00, 'box', 'active', '', 1),
   ('10', 'Anar', 40.00, 'piece', 'active', '', 1),
   ('11', 'Bomb Small', 15.00, 'box', 'active', '', 1),
-  ('12', 'Bomb Big', 35.00, 'box', 'active', '', 1),
+  ('12', 'Bomb Big', 35.00, 'box', 'active', '', 1),  
   ('13', 'Twinkling Star', 22.00, 'box', 'active', '', 1),
   ('14', 'Color Matches', 5.00, 'box', 'active', '', 1),
   ('15', 'Whistling Rocket', 28.00, 'piece', 'active', '', 1);
